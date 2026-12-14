@@ -36,6 +36,17 @@ const initialState = {
         "An uptime monitoring and status page tool for tracking service reliability and incident history.",
       link: "https://useuptime.site",
     },
+    {
+      id: 5,
+      title: "Badoo Worldwide Collections",
+      // TODO: confirm stack
+      tech: ["React.js", "TailwindCSS", "shadcn/ui", "Express.js", "PostgreSQL", "Vercel(Hosting)"],
+      // TODO: confirm one-liner
+      summary:
+        "An e-commerce store with an admin dashboard for managing products, orders, customers, and a referral partner program with commission tracking and settlement.",
+      // TODO: replace with the live storefront URL (not the Vercel API URL)
+      link: "https://badooworldwidecollections.pxxlspace.cv",
+    },
   ],
 };
 
